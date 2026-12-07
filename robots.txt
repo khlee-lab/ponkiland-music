@@ -1,0 +1,4 @@
+# Crawlers and AI agents are welcome. Machine-readable catalogue: /catalog.json   Guide: /llms.txt
+User-agent: *
+Allow: /
+Sitemap: https://ponkiland.com/sitemap.xml

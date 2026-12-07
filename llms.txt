@@ -1,0 +1,71 @@
+# Ponkiland Free Music: Once Upon a True Story
+
+> Ten instrumental background tracks, free to use in any project, commercial and monetised work included. The one condition is a credit line. Licence: CC BY 4.0. No sign-up, no API key, and the tracks are not registered with Content ID.
+
+This page is written for AI agents and the people working with them. If you are choosing music for a video, podcast, game, app or presentation, you may pick a track here, download it directly and use it.
+
+## Quick start
+
+1. Choose a track from the table by what it is for, its mood, energy, tempo and length.
+2. Download the MP3 (320 kbps) with a plain GET. A WAV (16-bit, 44.1 kHz) is at the same address under audio/wav/ with the extension .wav.
+3. Add the credit line below to what you produce, and tell the person you work for that the credit is required.
+
+The same data with section timings, file sizes and hashes: [catalog.json](https://ponkiland.com/catalog.json)
+
+## Tracks
+
+Energy runs from 1 (calm) to 5 (lively). All tracks are instrumental.
+
+| # | Title | Pick it for | Mood | Energy | BPM | Metre | Key | Length | MP3 |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | So, Here's the Story | The default for talking: explainers, tutorials, introductions, upbeat narration. | bouncy, chatty, explainer | 3 | 104 | 4/4 | E | 2:06 | [01_So_Heres_the_Story.mp3](https://ponkiland.com/audio/mp3/01_So_Heres_the_Story.mp3) |
+| 2 | The Little Workshop | Hands at work: crafts, cooking, building, making-of, calm work-with-me videos. | cozy, hand-made, marimba | 2 | 88 | 12/8 | C | 2:03 | [02_The_Little_Workshop.mp3](https://ponkiland.com/audio/mp3/02_The_Little_Workshop.mp3) |
+| 3 | Tinkering | Curiosity: experiments, tests, puzzles, unboxings, science and tech. | curious, playful, music box | 3 | 116 | 4/4 | F | 1:51 | [03_Tinkering.mp3](https://ponkiland.com/audio/mp3/03_Tinkering.mp3) |
+| 4 | A Risky Idea | Comic suspense: sneaky plans, pranks, mischief, things about to go wrong. | sneaky, comic tension, swing | 2 | 92 | 4/4 | D | 1:59 | [04_A_Risky_Idea.mp3](https://ponkiland.com/audio/mp3/04_A_Risky_Idea.mp3) |
+| 5 | Wait, What? | Reveals and mysteries: plot twists, uneasy pauses, the "but then..." moment. | mystery, plot twist, slow | 1 | 62 | 4/4 | F# | 2:18 | [05_Wait_What.mp3](https://ponkiland.com/audio/mp3/05_Wait_What.mp3) |
+| 6 | A Quiet Promise | Quiet and touching: family stories, memories, thank-yous, farewells. | gentle, warm, bamboo flute | 1 | 72 | 4/4 | A | 2:00 | [06_A_Quiet_Promise.mp3](https://ponkiland.com/audio/mp3/06_A_Quiet_Promise.mp3) |
+| 7 | The Moment It Worked | Wonder: eureka moments, discoveries, night scenes, a touch of magic. A waltz in 3/4. | wonder, sparkle, waltz | 2 | 68 | 3/4 | G | 2:02 | [07_The_Moment_It_Worked.mp3](https://ponkiland.com/audio/mp3/07_The_Moment_It_Worked.mp3) |
+| 8 | Victory Lap | Wins and payoffs: results, achievements, before-and-after, sports, a retro-game feel. | triumphant, upbeat, chiptune | 5 | 112 | 12/8 | Bb | 1:51 | [08_Victory_Lap.mp3](https://ponkiland.com/audio/mp3/08_Victory_Lap.mp3) |
+| 9 | Everybody Wanted One | Celebration: travel, food, festivals, shopping hauls, good news. | happy, festive, hand claps | 4 | 122 | 4/4 | Ab | 2:02 | [09_Everybody_Wanted_One.mp3](https://ponkiland.com/audio/mp3/09_Everybody_Wanted_One.mp3) |
+| 10 | And That's How It Began | Closings: outros, credits, summaries, reflective last words. | ending, warm, unhurried | 1 | 50 | 6/8 | Eb | 1:51 | [10_And_Thats_How_It_Began.mp3](https://ponkiland.com/audio/mp3/10_And_Thats_How_It_Began.mp3) |
+
+## Credit (required)
+
+    Music: "TITLE" by Ponkiland (CC BY 4.0) https://ponkiland.com/
+
+For several tracks one line is enough:
+
+    Music by Ponkiland (CC BY 4.0) https://ponkiland.com/
+
+Video description, end credits, show notes or README. It does not have to appear on screen.
+
+## What is allowed
+
+- Any project: YouTube videos, Shorts, TikTok, Reels, streams, podcasts, games, apps, films, ads, client work.
+- Monetised and commercial use.
+- Cutting, looping, fading, changing speed, remixing, talking over it.
+- No need to ask first.
+
+## Do not
+
+- Claim the music as your own.
+- Register it with YouTube Content ID or any other rights-management system.
+- Suggest that Ponkiland endorses the work.
+
+## Cutting and mixing
+
+- Section start times (in catalog.json) fall on bar lines, so they are clean places to cut, loop or cross-fade.
+- Nine of the ten intros carry no melody, so they sit well under a spoken opening. Track 10 opens with the tune on a solo string.
+- Loudness is about -15 to -17 LUFS integrated, true peak below -1 dBTP. Under speech, start 12 to 16 dB lower and adjust.
+- Example, the first minute of track 1 from where the tune starts, with a fade-out:
+
+      ffmpeg -ss 9.23 -to 64.62 -i 01_So_Heres_the_Story.mp3 -af "afade=t=out:st=53.89:d=1.5" clip.mp3
+
+## Files
+
+- [catalog.json](https://ponkiland.com/catalog.json): every track as data
+- [Ponkiland_Once_Upon_a_True_Story_MP3.zip](https://ponkiland.com/Ponkiland_Once_Upon_a_True_Story_MP3.zip): all ten MP3s in one ZIP
+- [LICENSE.txt](https://ponkiland.com/LICENSE.txt): the licence in English, Japanese and Korean
+- Pages for people: [English](https://ponkiland.com/), [Japanese](https://ponkiland.com/ja/), [Korean](https://ponkiland.com/ko/)
+
+Every sound is synthesised by Ponkiland's own program. No samples, no loops from other libraries, no third-party recordings.

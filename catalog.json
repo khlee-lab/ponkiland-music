@@ -1,0 +1,1235 @@
+{
+ "schema": "ponkiland-music-catalog/1",
+ "album": "Once Upon a True Story",
+ "artist": "Ponkiland",
+ "site": "https://ponkiland.com/",
+ "guide": "llms.txt",
+ "updated": "2026-12-07",
+ "audio_version": "c5d7bfc0",
+ "track_count": 10,
+ "total_duration_s": 1208.15,
+ "summary": "Ten instrumental background tracks, free to use in any project, commercial and monetised work included. The one condition is a credit line.",
+ "license": {
+  "id": "CC-BY-4.0",
+  "name": "Creative Commons Attribution 4.0 International",
+  "url": "https://creativecommons.org/licenses/by/4.0/",
+  "text": "LICENSE.txt",
+  "commercial_use": true,
+  "monetised_use": true,
+  "modification": true,
+  "attribution_required": true,
+  "sign_up_required": false,
+  "api_key_required": false,
+  "content_id_registered": false
+ },
+ "credit": {
+  "required": true,
+  "one_track": "Music: \"TITLE\" by Ponkiland (CC BY 4.0) https://ponkiland.com/",
+  "several_tracks": "Music by Ponkiland (CC BY 4.0) https://ponkiland.com/",
+  "where": "Video description, end credits, show notes or README. It does not have to appear on screen."
+ },
+ "how_to_use": [
+  "Pick a track by pick_when, moods, energy (1 calm to 5 lively), bpm and duration_s.",
+  "GET files.mp3 or files.wav. No key, no sign-up. Paths are relative to this file.",
+  "Section starts fall on bar lines: clean places to cut, loop or cross-fade. bar_s is the length of one bar.",
+  "Put the credit line in what you produce, and tell the person you work for that the credit is required."
+ ],
+ "do_not": [
+  "Claim the music as your own.",
+  "Register it with YouTube Content ID or any other rights-management system.",
+  "Suggest that Ponkiland endorses the work."
+ ],
+ "made_from": "Every sound is synthesised by Ponkiland's own program. No samples, no loops from other libraries, no third-party recordings.",
+ "zip": {
+  "path": "Ponkiland_Once_Upon_a_True_Story_MP3.zip",
+  "url": "https://ponkiland.com/Ponkiland_Once_Upon_a_True_Story_MP3.zip",
+  "bytes": 49830661,
+  "sha256": "08edbefa67a065f755289a1f2bde5d6c9277d3320b179eff1e86728b91a31c6e",
+  "format": "All ten MP3s, the cover and LICENSE.txt"
+ },
+ "pages": {
+  "en": "https://ponkiland.com/",
+  "ja": "https://ponkiland.com/ja/",
+  "ko": "https://ponkiland.com/ko/"
+ },
+ "tracks": [
+  {
+   "id": "so-heres-the-story",
+   "number": 1,
+   "title": "So, Here's the Story",
+   "title_ja": "\u3055\u3066\u3001\u3053\u3093\u306a\u8a71\u304c\u3042\u308a\u307e\u3059",
+   "title_ko": "\uc790, \uc774\uc57c\uae30\ub294 \uc774\ub807\uc2b5\ub2c8\ub2e4",
+   "pick_when": "The default for talking: explainers, tutorials, introductions, upbeat narration.",
+   "use_for": {
+    "en": "Explainers, how-to videos, chatty intros",
+    "ja": "\u89e3\u8aac\u52d5\u753b\u3001\u30cf\u30a6\u30c4\u30fc\u3001\u30c8\u30fc\u30af\u306e\u5c0e\u5165\u306b",
+    "ko": "\uc124\uba85 \uc601\uc0c1, \ud558\uc6b0\ud22c, \uc218\ub2e4\uc2a4\ub7ec\uc6b4 \uc778\ud2b8\ub85c\uc5d0"
+   },
+   "sound": {
+    "en": "Plucked strings strolling over strummed chords and a woodblock",
+    "ja": "\u30b9\u30c8\u30ed\u30fc\u30af\u3068\u30a6\u30c3\u30c9\u30d6\u30ed\u30c3\u30af\u306e\u4e0a\u3092\u6b69\u304f\u3001\u306f\u3058\u304f\u5f26",
+    "ko": "\uc2a4\ud2b8\ub7fc\uacfc \uc6b0\ub4dc\ube14\ub85d \uc704\ub97c \uac77\ub294 \ub72f\ub294 \ud604"
+   },
+   "moods": {
+    "en": [
+     "bouncy",
+     "chatty",
+     "explainer"
+    ],
+    "ja": [
+     "\u8efd\u5feb",
+     "\u304a\u3057\u3083\u3079\u308a",
+     "\u89e3\u8aac"
+    ],
+    "ko": [
+     "\uacbd\ucf8c",
+     "\uc218\ub2e4",
+     "\uc124\uba85"
+    ]
+   },
+   "energy": 3,
+   "vocals": false,
+   "instruments": [
+    "plucked strings",
+    "strummed chords",
+    "woodblock",
+    "bamboo flute",
+    "music box"
+   ],
+   "bpm": 104,
+   "metre": "4/4",
+   "bar_s": 2.308,
+   "key": "E",
+   "scale": "Korean pentatonic (pyeongjo)",
+   "duration_s": 126.07,
+   "duration": "2:06",
+   "loudness_lufs": -15.76,
+   "true_peak_dbtp": -1.15,
+   "sections": [
+    {
+     "name": "intro",
+     "start_s": 0.0,
+     "end_s": 9.23,
+     "note": "Accompaniment only, no melody."
+    },
+    {
+     "name": "theme",
+     "start_s": 9.23,
+     "end_s": 27.69,
+     "note": "Main tune."
+    },
+    {
+     "name": "theme",
+     "start_s": 27.69,
+     "end_s": 46.15,
+     "note": "Main tune."
+    },
+    {
+     "name": "bridge",
+     "start_s": 46.15,
+     "end_s": 64.62,
+     "note": "Softer. Another instrument takes the tune."
+    },
+    {
+     "name": "reprise",
+     "start_s": 64.62,
+     "end_s": 83.08,
+     "note": "Main tune again, fuller, melody doubled."
+    },
+    {
+     "name": "reprise",
+     "start_s": 83.08,
+     "end_s": 101.54,
+     "note": "Main tune again, fuller, melody doubled."
+    },
+    {
+     "name": "finale",
+     "start_s": 101.54,
+     "end_s": 120.46,
+     "note": "Last and fullest pass of the tune."
+    },
+    {
+     "name": "ending",
+     "start_s": 120.46,
+     "end_s": 126.07,
+     "note": "Slows down and lets the last chord ring."
+    }
+   ],
+   "notes": [],
+   "page": "https://ponkiland.com/#so-heres-the-story",
+   "files": {
+    "mp3": {
+     "path": "audio/mp3/01_So_Heres_the_Story.mp3",
+     "url": "https://ponkiland.com/audio/mp3/01_So_Heres_the_Story.mp3",
+     "bytes": 5156084,
+     "sha256": "495afe63b0f218990327e722479e52d7d1cc936dba5751aaedc385ab75bd42d8",
+     "format": "MP3, 320 kbps, 44.1 kHz stereo"
+    },
+    "wav": {
+     "path": "audio/wav/01_So_Heres_the_Story.wav",
+     "url": "https://ponkiland.com/audio/wav/01_So_Heres_the_Story.wav",
+     "bytes": 22238256,
+     "sha256": "0c6e10e1fc246ef35abd4a252171907e8ace47db39f507d52eb0d988c69df0f8",
+     "format": "WAV, 16-bit, 44.1 kHz stereo"
+    }
+   },
+   "credit": "Music: \"So, Here's the Story\" by Ponkiland (CC BY 4.0) https://ponkiland.com/"
+  },
+  {
+   "id": "the-little-workshop",
+   "number": 2,
+   "title": "The Little Workshop",
+   "title_ja": "\u5c0f\u3055\u306a\u5de5\u623f",
+   "title_ko": "\uc791\uc740 \uacf5\ubc29",
+   "pick_when": "Hands at work: crafts, cooking, building, making-of, calm work-with-me videos.",
+   "use_for": {
+    "en": "Making-of videos, crafts, cooking, work-with-me",
+    "ja": "\u30e1\u30a4\u30ad\u30f3\u30b0\u3001\u3082\u306e\u3065\u304f\u308a\u3001\u6599\u7406\u3001\u4f5c\u696d\u52d5\u753b\u306b",
+    "ko": "\uba54\uc774\ud0b9, \ub9cc\ub4e4\uae30, \uc694\ub9ac, \uc791\uc5c5 \ube0c\uc774\ub85c\uadf8\uc5d0"
+   },
+   "sound": {
+    "en": "Marimba over rolling strings in a lilting 12/8",
+    "ja": "\u8ee2\u304c\u308b\u5f26\u306e\u4e0a\u3067\u30de\u30ea\u30f3\u30d0\u304c\u6b4c\u3046\u3001\u3086\u308c\u308b12/8\u62cd\u5b50",
+    "ko": "\uad74\ub7ec\uac00\ub294 \ud604 \uc704\uc758 \ub9c8\ub9bc\ubc14, \ud754\ub4e4\ub9ac\ub294 12/8\ubc15\uc790"
+   },
+   "moods": {
+    "en": [
+     "cozy",
+     "hand-made",
+     "marimba"
+    ],
+    "ja": [
+     "\u307b\u3063\u3053\u308a",
+     "\u624b\u4ed5\u4e8b",
+     "\u30de\u30ea\u30f3\u30d0"
+    ],
+    "ko": [
+     "\uc544\ub291",
+     "\uc190\uc791\uc5c5",
+     "\ub9c8\ub9bc\ubc14"
+    ]
+   },
+   "energy": 2,
+   "vocals": false,
+   "instruments": [
+    "marimba",
+    "rolling string arpeggios",
+    "woodblock",
+    "music box",
+    "plucked strings"
+   ],
+   "bpm": 88,
+   "metre": "12/8",
+   "bar_s": 2.727,
+   "key": "C",
+   "scale": "Japanese pentatonic (yo)",
+   "duration_s": 123.99,
+   "duration": "2:03",
+   "loudness_lufs": -15.31,
+   "true_peak_dbtp": -1.15,
+   "sections": [
+    {
+     "name": "intro",
+     "start_s": 0.0,
+     "end_s": 10.91,
+     "note": "Woodblock, then bass and arpeggios. No melody."
+    },
+    {
+     "name": "theme",
+     "start_s": 10.91,
+     "end_s": 32.73,
+     "note": "Main tune."
+    },
+    {
+     "name": "theme",
+     "start_s": 32.73,
+     "end_s": 54.55,
+     "note": "Main tune."
+    },
+    {
+     "name": "bridge",
+     "start_s": 54.55,
+     "end_s": 76.36,
+     "note": "Softer. Another instrument takes the tune."
+    },
+    {
+     "name": "reprise",
+     "start_s": 76.36,
+     "end_s": 98.18,
+     "note": "Main tune again, fuller, melody doubled."
+    },
+    {
+     "name": "finale",
+     "start_s": 98.18,
+     "end_s": 120.0,
+     "note": "Last and fullest pass of the tune."
+    },
+    {
+     "name": "ending",
+     "start_s": 120.0,
+     "end_s": 123.99,
+     "note": "Stops on a short two-note tag."
+    }
+   ],
+   "notes": [],
+   "page": "https://ponkiland.com/#the-little-workshop",
+   "files": {
+    "mp3": {
+     "path": "audio/mp3/02_The_Little_Workshop.mp3",
+     "url": "https://ponkiland.com/audio/mp3/02_The_Little_Workshop.mp3",
+     "bytes": 5072491,
+     "sha256": "a820cca268324e1deea9e6d3d586324c765da136736a8be84b4d8f66c270111e",
+     "format": "MP3, 320 kbps, 44.1 kHz stereo"
+    },
+    "wav": {
+     "path": "audio/wav/02_The_Little_Workshop.wav",
+     "url": "https://ponkiland.com/audio/wav/02_The_Little_Workshop.wav",
+     "bytes": 21872028,
+     "sha256": "cc1f1221d60844c23fb26172b828e061c3e19fd3157c0a9ee2e693e6db88614d",
+     "format": "WAV, 16-bit, 44.1 kHz stereo"
+    }
+   },
+   "credit": "Music: \"The Little Workshop\" by Ponkiland (CC BY 4.0) https://ponkiland.com/"
+  },
+  {
+   "id": "tinkering",
+   "number": 3,
+   "title": "Tinkering",
+   "title_ja": "\u3042\u308c\u3053\u308c\u8a66\u4f5c\u4e2d",
+   "title_ko": "\ub69d\ub531\ub69d\ub531",
+   "pick_when": "Curiosity: experiments, tests, puzzles, unboxings, science and tech.",
+   "use_for": {
+    "en": "Experiments, unboxings, building things",
+    "ja": "\u5b9f\u9a13\u3001\u958b\u5c01\u3001\u5de5\u4f5c\u306e\u5834\u9762\u306b",
+    "ko": "\uc2e4\ud5d8, \uc5b8\ubc15\uc2f1, \ubb34\uc5b8\uac00 \ub9cc\ub4dc\ub294 \uc7a5\uba74\uc5d0"
+   },
+   "sound": {
+    "en": "Music box over clockwork pizzicato",
+    "ja": "\u305c\u3093\u307e\u3044\u4ed5\u639b\u3051\u306e\u30d4\u30c1\u30ab\u30fc\u30c8\u306b\u30aa\u30eb\u30b4\u30fc\u30eb",
+    "ko": "\ud0dc\uc5fd\ucc98\ub7fc \ub3c4\ub294 \ud53c\uce58\uce74\ud1a0 \uc704\uc758 \uc624\ub974\uace8"
+   },
+   "moods": {
+    "en": [
+     "curious",
+     "playful",
+     "music box"
+    ],
+    "ja": [
+     "\u597d\u5947\u5fc3",
+     "\u904a\u3073\u5fc3",
+     "\u30aa\u30eb\u30b4\u30fc\u30eb"
+    ],
+    "ko": [
+     "\ud638\uae30\uc2ec",
+     "\uc7a5\ub09c\uae30",
+     "\uc624\ub974\uace8"
+    ]
+   },
+   "energy": 3,
+   "vocals": false,
+   "instruments": [
+    "music box",
+    "pizzicato strings",
+    "woodblock",
+    "marimba"
+   ],
+   "bpm": 116,
+   "metre": "4/4",
+   "bar_s": 2.069,
+   "key": "F",
+   "scale": "Japanese pentatonic (yo)",
+   "duration_s": 111.56,
+   "duration": "1:51",
+   "loudness_lufs": -15.08,
+   "true_peak_dbtp": -1.15,
+   "sections": [
+    {
+     "name": "intro",
+     "start_s": 0.0,
+     "end_s": 8.28,
+     "note": "Pizzicato pattern, then woodblock and bass. No melody."
+    },
+    {
+     "name": "theme",
+     "start_s": 8.28,
+     "end_s": 24.83,
+     "note": "Main tune."
+    },
+    {
+     "name": "theme",
+     "start_s": 24.83,
+     "end_s": 41.38,
+     "note": "Main tune."
+    },
+    {
+     "name": "bridge",
+     "start_s": 41.38,
+     "end_s": 57.93,
+     "note": "Softer. Another instrument takes the tune."
+    },
+    {
+     "name": "reprise",
+     "start_s": 57.93,
+     "end_s": 74.48,
+     "note": "Main tune again, fuller, melody doubled."
+    },
+    {
+     "name": "breakdown",
+     "start_s": 74.48,
+     "end_s": 91.03,
+     "note": "Thinner: bass, drums and one solo instrument."
+    },
+    {
+     "name": "finale",
+     "start_s": 91.03,
+     "end_s": 107.59,
+     "note": "Last and fullest pass of the tune."
+    },
+    {
+     "name": "ending",
+     "start_s": 107.59,
+     "end_s": 111.56,
+     "note": "Stops on a short two-note tag."
+    }
+   ],
+   "notes": [],
+   "page": "https://ponkiland.com/#tinkering",
+   "files": {
+    "mp3": {
+     "path": "audio/mp3/03_Tinkering.mp3",
+     "url": "https://ponkiland.com/audio/mp3/03_Tinkering.mp3",
+     "bytes": 4575110,
+     "sha256": "23d232494456285b50d6b05f8d3f8ed79e8ae3cbfd941f159d2b0f1183d9033a",
+     "format": "MP3, 320 kbps, 44.1 kHz stereo"
+    },
+    "wav": {
+     "path": "audio/wav/03_Tinkering.wav",
+     "url": "https://ponkiland.com/audio/wav/03_Tinkering.wav",
+     "bytes": 19678784,
+     "sha256": "5381b2117dbc2595c9e38eefe0542d231ec218fe3333eb426fe21064bec2b87c",
+     "format": "WAV, 16-bit, 44.1 kHz stereo"
+    }
+   },
+   "credit": "Music: \"Tinkering\" by Ponkiland (CC BY 4.0) https://ponkiland.com/"
+  },
+  {
+   "id": "a-risky-idea",
+   "number": 4,
+   "title": "A Risky Idea",
+   "title_ja": "\u3042\u3076\u306a\u3044\u601d\u3044\u3064\u304d",
+   "title_ko": "\uc704\ud5d8\ud55c \uc0dd\uac01",
+   "pick_when": "Comic suspense: sneaky plans, pranks, mischief, things about to go wrong.",
+   "use_for": {
+    "en": "Plans going wrong, pranks, mischief, cats",
+    "ja": "\u305f\u304f\u3089\u307f\u3001\u3044\u305f\u305a\u3089\u3001\u5931\u6557\u8ac7\u3001\u306d\u3053\u52d5\u753b\u306b",
+    "ko": "\uafcd\uafcd\uc774, \uc7a5\ub09c, \uc2e4\ud328\ub2f4, \uace0\uc591\uc774 \uc601\uc0c1\uc5d0"
+   },
+   "sound": {
+    "en": "Swung pizzicato on tiptoe, with a walking bass",
+    "ja": "\u5fcd\u3073\u8db3\u306e\u30b9\u30a6\u30a3\u30f3\u30b0\u30fb\u30d4\u30c1\u30ab\u30fc\u30c8\u3068\u30a6\u30a9\u30fc\u30ad\u30f3\u30b0\u30d9\u30fc\u30b9",
+    "ko": "\uc0b4\uae08\uc0b4\uae08 \uc2a4\uc719 \ud53c\uce58\uce74\ud1a0\uc640 \uc6cc\ud0b9 \ubca0\uc774\uc2a4"
+   },
+   "moods": {
+    "en": [
+     "sneaky",
+     "comic tension",
+     "swing"
+    ],
+    "ja": [
+     "\u3053\u3063\u305d\u308a",
+     "\u30b3\u30df\u30ab\u30eb\u306a\u7dca\u5f35",
+     "\u30b9\u30a6\u30a3\u30f3\u30b0"
+    ],
+    "ko": [
+     "\uc0b4\uae08\uc0b4\uae08",
+     "\ucf54\ubbf9\ud55c \uae34\uc7a5",
+     "\uc2a4\uc719"
+    ]
+   },
+   "energy": 2,
+   "vocals": false,
+   "instruments": [
+    "pizzicato strings",
+    "walking bass",
+    "light percussion",
+    "flute",
+    "marimba"
+   ],
+   "bpm": 92,
+   "metre": "4/4",
+   "bar_s": 2.609,
+   "key": "D",
+   "scale": "Japanese pentatonic (miyako-bushi)",
+   "duration_s": 119.69,
+   "duration": "1:59",
+   "loudness_lufs": -16.83,
+   "true_peak_dbtp": -1.15,
+   "sections": [
+    {
+     "name": "intro",
+     "start_s": 0.0,
+     "end_s": 10.43,
+     "note": "Walking bass, then percussion and chords. No melody."
+    },
+    {
+     "name": "theme",
+     "start_s": 10.43,
+     "end_s": 31.3,
+     "note": "Main tune."
+    },
+    {
+     "name": "theme",
+     "start_s": 31.3,
+     "end_s": 52.17,
+     "note": "Main tune."
+    },
+    {
+     "name": "bridge",
+     "start_s": 52.17,
+     "end_s": 73.04,
+     "note": "Softer. Another instrument takes the tune."
+    },
+    {
+     "name": "reprise",
+     "start_s": 73.04,
+     "end_s": 93.91,
+     "note": "Main tune again, fuller, melody doubled."
+    },
+    {
+     "name": "finale",
+     "start_s": 93.91,
+     "end_s": 114.78,
+     "note": "Last and fullest pass of the tune."
+    },
+    {
+     "name": "ending",
+     "start_s": 114.78,
+     "end_s": 119.69,
+     "note": "Tiptoes out quietly."
+    }
+   ],
+   "notes": [],
+   "page": "https://ponkiland.com/#a-risky-idea",
+   "files": {
+    "mp3": {
+     "path": "audio/mp3/04_A_Risky_Idea.mp3",
+     "url": "https://ponkiland.com/audio/mp3/04_A_Risky_Idea.mp3",
+     "bytes": 4901121,
+     "sha256": "992dd04294c7b3ff3b4f7a3365bf5ee07cbc694483071206d9121d3d32b87c9c",
+     "format": "MP3, 320 kbps, 44.1 kHz stereo"
+    },
+    "wav": {
+     "path": "audio/wav/04_A_Risky_Idea.wav",
+     "url": "https://ponkiland.com/audio/wav/04_A_Risky_Idea.wav",
+     "bytes": 21114100,
+     "sha256": "f61a357bca5e4fb67715847bc66031e3fc96882db9f50de33b6fc35397d7b554",
+     "format": "WAV, 16-bit, 44.1 kHz stereo"
+    }
+   },
+   "credit": "Music: \"A Risky Idea\" by Ponkiland (CC BY 4.0) https://ponkiland.com/"
+  },
+  {
+   "id": "wait-what",
+   "number": 5,
+   "title": "Wait, What?",
+   "title_ja": "\u3048\u3001\u3061\u3087\u3063\u3068\u5f85\u3063\u3066?",
+   "title_ko": "\uc7a0\uae50, \ubb50\ub77c\uace0?",
+   "pick_when": "Reveals and mysteries: plot twists, uneasy pauses, the \"but then...\" moment.",
+   "use_for": {
+    "en": "Reveals, mysteries, the \"but then\u2026\" moment",
+    "ja": "\u7a2e\u660e\u304b\u3057\u3001\u30df\u30b9\u30c6\u30ea\u30fc\u3001\u300c\u3068\u3053\u308d\u304c\u2026\u300d\u306e\u5834\u9762\u306b",
+    "ko": "\ubc18\uc804 \uacf5\uac1c, \ubbf8\uc2a4\ud130\ub9ac, \"\uadf8\ub7f0\ub370\u2026\" \ud558\ub294 \uc21c\uac04\uc5d0"
+   },
+   "sound": {
+    "en": "Slow strings over a drone, a glassy music box, a heartbeat",
+    "ja": "\u30c9\u30ed\u30fc\u30f3\u306e\u4e0a\u306e\u3086\u3063\u304f\u308a\u3057\u305f\u5f26\u3001\u30ac\u30e9\u30b9\u306e\u3088\u3046\u306a\u30aa\u30eb\u30b4\u30fc\u30eb\u3001\u9f13\u52d5",
+    "ko": "\ub4dc\ub860 \uc704\uc758 \ub290\ub9b0 \ud604, \uc720\ub9ac \uac19\uc740 \uc624\ub974\uace8, \uc2ec\uc7a5 \ubc15\ub3d9"
+   },
+   "moods": {
+    "en": [
+     "mystery",
+     "plot twist",
+     "slow"
+    ],
+    "ja": [
+     "\u30df\u30b9\u30c6\u30ea\u30fc",
+     "\u3069\u3093\u3067\u3093\u8fd4\u3057",
+     "\u30b9\u30ed\u30fc"
+    ],
+    "ko": [
+     "\ubbf8\uc2a4\ud130\ub9ac",
+     "\ubc18\uc804",
+     "\ub290\ub9bc"
+    ]
+   },
+   "energy": 1,
+   "vocals": false,
+   "instruments": [
+    "slow plucked strings",
+    "drone",
+    "music box",
+    "flute",
+    "soft heartbeat drum"
+   ],
+   "bpm": 62,
+   "metre": "4/4",
+   "bar_s": 3.871,
+   "key": "F#",
+   "scale": "Japanese pentatonic (miyako-bushi)",
+   "duration_s": 138.05,
+   "duration": "2:18",
+   "loudness_lufs": -17.15,
+   "true_peak_dbtp": -1.15,
+   "sections": [
+    {
+     "name": "intro",
+     "start_s": 0.0,
+     "end_s": 7.74,
+     "note": "Sparse chords over a drone, with a two-note music-box figure."
+    },
+    {
+     "name": "theme",
+     "start_s": 7.74,
+     "end_s": 38.71,
+     "note": "Main tune."
+    },
+    {
+     "name": "theme",
+     "start_s": 38.71,
+     "end_s": 69.68,
+     "note": "Main tune."
+    },
+    {
+     "name": "bridge",
+     "start_s": 69.68,
+     "end_s": 100.65,
+     "note": "Softer. Another instrument takes the tune."
+    },
+    {
+     "name": "finale",
+     "start_s": 100.65,
+     "end_s": 132.39,
+     "note": "Last and fullest pass of the tune."
+    },
+    {
+     "name": "ending",
+     "start_s": 132.39,
+     "end_s": 138.05,
+     "note": "Slows down and lets the last chord ring."
+    }
+   ],
+   "notes": [],
+   "page": "https://ponkiland.com/#wait-what",
+   "files": {
+    "mp3": {
+     "path": "audio/mp3/05_Wait_What.mp3",
+     "url": "https://ponkiland.com/audio/mp3/05_Wait_What.mp3",
+     "bytes": 5634638,
+     "sha256": "f1671766ee313c1b1eab3ed4203799a58b99db1abc8aada3dd755ef41f46b7ac",
+     "format": "MP3, 320 kbps, 44.1 kHz stereo"
+    },
+    "wav": {
+     "path": "audio/wav/05_Wait_What.wav",
+     "url": "https://ponkiland.com/audio/wav/05_Wait_What.wav",
+     "bytes": 24352536,
+     "sha256": "7e002320c1260696581a6df9485f5840d3d56133e0f725d038ea3bac3515f7e1",
+     "format": "WAV, 16-bit, 44.1 kHz stereo"
+    }
+   },
+   "credit": "Music: \"Wait, What?\" by Ponkiland (CC BY 4.0) https://ponkiland.com/"
+  },
+  {
+   "id": "a-quiet-promise",
+   "number": 6,
+   "title": "A Quiet Promise",
+   "title_ja": "\u9759\u304b\u306a\u7d04\u675f",
+   "title_ko": "\uc870\uc6a9\ud55c \uc57d\uc18d",
+   "pick_when": "Quiet and touching: family stories, memories, thank-yous, farewells.",
+   "use_for": {
+    "en": "Family stories, memories, thank-yous",
+    "ja": "\u5bb6\u65cf\u306e\u8a71\u3001\u601d\u3044\u51fa\u3001\u611f\u8b1d\u306e\u30e1\u30c3\u30bb\u30fc\u30b8\u306b",
+    "ko": "\uac00\uc871 \uc774\uc57c\uae30, \ucd94\uc5b5, \uace0\ub9c8\uc6c0\uc744 \uc804\ud560 \ub54c"
+   },
+   "sound": {
+    "en": "Bamboo flute ballad over slow string arpeggios",
+    "ja": "\u3086\u3063\u304f\u308a\u3057\u305f\u5f26\u306e\u30a2\u30eb\u30da\u30b8\u30aa\u306b\u7af9\u7b1b\u306e\u30d0\u30e9\u30fc\u30c9",
+    "ko": "\ub290\ub9b0 \ud604 \uc544\ub974\ud398\uc9c0\uc624 \uc704\uc758 \ub300\ub098\ubb34 \ud53c\ub9ac \ubc1c\ub77c\ub4dc"
+   },
+   "moods": {
+    "en": [
+     "gentle",
+     "warm",
+     "bamboo flute"
+    ],
+    "ja": [
+     "\u3084\u3055\u3057\u3044",
+     "\u3042\u305f\u305f\u304b\u3044",
+     "\u7af9\u7b1b"
+    ],
+    "ko": [
+     "\uc794\uc794",
+     "\ub530\ub73b",
+     "\ub300\ub098\ubb34 \ud53c\ub9ac"
+    ]
+   },
+   "energy": 1,
+   "vocals": false,
+   "instruments": [
+    "bamboo flute",
+    "slow string arpeggios",
+    "soft pad",
+    "plucked strings",
+    "music box"
+   ],
+   "bpm": 72,
+   "metre": "4/4",
+   "bar_s": 3.332,
+   "key": "A",
+   "scale": "Korean pentatonic (pyeongjo)",
+   "duration_s": 120.18,
+   "duration": "2:00",
+   "loudness_lufs": -16.49,
+   "true_peak_dbtp": -1.35,
+   "sections": [
+    {
+     "name": "intro",
+     "start_s": 0.0,
+     "end_s": 6.67,
+     "note": "Slow arpeggios, no melody."
+    },
+    {
+     "name": "theme",
+     "start_s": 6.67,
+     "end_s": 33.33,
+     "note": "Main tune."
+    },
+    {
+     "name": "theme",
+     "start_s": 33.33,
+     "end_s": 60.0,
+     "note": "Main tune."
+    },
+    {
+     "name": "bridge",
+     "start_s": 60.0,
+     "end_s": 86.67,
+     "note": "Softer. Another instrument takes the tune."
+    },
+    {
+     "name": "finale",
+     "start_s": 86.67,
+     "end_s": 114.0,
+     "note": "Last and fullest pass of the tune."
+    },
+    {
+     "name": "ending",
+     "start_s": 114.0,
+     "end_s": 120.18,
+     "note": "Slows down and lets the last chord ring."
+    }
+   ],
+   "notes": [],
+   "page": "https://ponkiland.com/#a-quiet-promise",
+   "files": {
+    "mp3": {
+     "path": "audio/mp3/06_A_Quiet_Promise.mp3",
+     "url": "https://ponkiland.com/audio/mp3/06_A_Quiet_Promise.mp3",
+     "bytes": 4919932,
+     "sha256": "7fdf236f513acf5ea4d4ee9923b825853efe4c79d4336e3d7a28ce0dad35cefb",
+     "format": "MP3, 320 kbps, 44.1 kHz stereo"
+    },
+    "wav": {
+     "path": "audio/wav/06_A_Quiet_Promise.wav",
+     "url": "https://ponkiland.com/audio/wav/06_A_Quiet_Promise.wav",
+     "bytes": 21200364,
+     "sha256": "e5127702a1046f2eee1c84a845883e2071d87decc7c166408d9bbf7db9dd0f13",
+     "format": "WAV, 16-bit, 44.1 kHz stereo"
+    }
+   },
+   "credit": "Music: \"A Quiet Promise\" by Ponkiland (CC BY 4.0) https://ponkiland.com/"
+  },
+  {
+   "id": "the-moment-it-worked",
+   "number": 7,
+   "title": "The Moment It Worked",
+   "title_ja": "\u3046\u307e\u304f\u3044\u3063\u305f\u77ac\u9593",
+   "title_ko": "\ub4dc\ub514\uc5b4 \ub41c \uc21c\uac04",
+   "pick_when": "Wonder: eureka moments, discoveries, night scenes, a touch of magic. A waltz in 3/4.",
+   "use_for": {
+    "en": "Eureka moments, a bit of magic, night scenes",
+    "ja": "\u3072\u3089\u3081\u304d\u306e\u77ac\u9593\u3001\u3075\u3057\u304e\u306a\u5834\u9762\u3001\u591c\u306e\u30b7\u30fc\u30f3\u306b",
+    "ko": "\uae68\ub2ec\uc74c\uc758 \uc21c\uac04, \uc2e0\ube44\ub85c\uc6b4 \uc7a5\uba74, \ubc24 \ud48d\uacbd\uc5d0"
+   },
+   "sound": {
+    "en": "A music-box waltz",
+    "ja": "\u30aa\u30eb\u30b4\u30fc\u30eb\u306e\u30ef\u30eb\u30c4",
+    "ko": "\uc624\ub974\uace8 \uc648\uce20"
+   },
+   "moods": {
+    "en": [
+     "wonder",
+     "sparkle",
+     "waltz"
+    ],
+    "ja": [
+     "\u3075\u3057\u304e",
+     "\u304d\u3089\u3081\u304d",
+     "\u30ef\u30eb\u30c4"
+    ],
+    "ko": [
+     "\uc2e0\ube44",
+     "\ubc18\uc9dd\uc784",
+     "\uc648\uce20"
+    ]
+   },
+   "energy": 2,
+   "vocals": false,
+   "instruments": [
+    "music box",
+    "arpeggios",
+    "soft pad",
+    "flute",
+    "plucked strings"
+   ],
+   "bpm": 68,
+   "metre": "3/4",
+   "bar_s": 2.646,
+   "key": "G",
+   "scale": "Korean pentatonic (pyeongjo)",
+   "duration_s": 122.76,
+   "duration": "2:02",
+   "loudness_lufs": -16.48,
+   "true_peak_dbtp": -2.69,
+   "sections": [
+    {
+     "name": "intro",
+     "start_s": 0.0,
+     "end_s": 10.59,
+     "note": "Waltz accompaniment only, no melody."
+    },
+    {
+     "name": "theme",
+     "start_s": 10.59,
+     "end_s": 31.76,
+     "note": "Main tune."
+    },
+    {
+     "name": "theme",
+     "start_s": 31.76,
+     "end_s": 52.94,
+     "note": "Main tune."
+    },
+    {
+     "name": "bridge",
+     "start_s": 52.94,
+     "end_s": 74.12,
+     "note": "Softer. Another instrument takes the tune."
+    },
+    {
+     "name": "reprise",
+     "start_s": 74.12,
+     "end_s": 95.29,
+     "note": "Main tune again, fuller, melody doubled."
+    },
+    {
+     "name": "finale",
+     "start_s": 95.29,
+     "end_s": 117.0,
+     "note": "Last and fullest pass of the tune."
+    },
+    {
+     "name": "ending",
+     "start_s": 117.0,
+     "end_s": 122.76,
+     "note": "Slows down and lets the last chord ring."
+    }
+   ],
+   "notes": [],
+   "page": "https://ponkiland.com/#the-moment-it-worked",
+   "files": {
+    "mp3": {
+     "path": "audio/mp3/07_The_Moment_It_Worked.mp3",
+     "url": "https://ponkiland.com/audio/mp3/07_The_Moment_It_Worked.mp3",
+     "bytes": 5023382,
+     "sha256": "7cf923910ce1f9add948fe73c2bc4bd221ba64490db9a72b6f94480e347edcb1",
+     "format": "MP3, 320 kbps, 44.1 kHz stereo"
+    },
+    "wav": {
+     "path": "audio/wav/07_The_Moment_It_Worked.wav",
+     "url": "https://ponkiland.com/audio/wav/07_The_Moment_It_Worked.wav",
+     "bytes": 21654492,
+     "sha256": "ba814b18c0a771ca610d5876674fc0ad972489e1bdd7d7e88df9e3f544f95c7a",
+     "format": "WAV, 16-bit, 44.1 kHz stereo"
+    }
+   },
+   "credit": "Music: \"The Moment It Worked\" by Ponkiland (CC BY 4.0) https://ponkiland.com/"
+  },
+  {
+   "id": "victory-lap",
+   "number": 8,
+   "title": "Victory Lap",
+   "title_ja": "\u30a6\u30a4\u30cb\u30f3\u30b0\u30e9\u30f3",
+   "title_ko": "\uc2b9\ub9ac\uc758 \ud55c \ubc14\ud034",
+   "pick_when": "Wins and payoffs: results, achievements, before-and-after, sports, a retro-game feel.",
+   "use_for": {
+    "en": "Wins, results, before-and-after, sports",
+    "ja": "\u52dd\u5229\u3001\u7d50\u679c\u767a\u8868\u3001\u30d3\u30d5\u30a9\u30fc\u30a2\u30d5\u30bf\u30fc\u3001\u30b9\u30dd\u30fc\u30c4\u306b",
+    "ko": "\uc2b9\ub9ac, \uacb0\uacfc \ubc1c\ud45c, \ube44\ud3ec\u00b7\uc560\ud504\ud130, \uc2a4\ud3ec\uce20\uc5d0"
+   },
+   "sound": {
+    "en": "8-bit fanfare galloping over hand drums, one key up for the last lap",
+    "ja": "\u592a\u9f13\u306e\u4e0a\u3092\u99c6\u3051\u308b8\u30d3\u30c3\u30c8\u306e\u30d5\u30a1\u30f3\u30d5\u30a1\u30fc\u30ec\u3001\u6700\u5f8c\u306f\u8ee2\u8abf",
+    "ko": "\ubd81 \uc704\ub97c \ub2ec\ub9ac\ub294 8\ube44\ud2b8 \ud321\ud30c\ub974, \ub9c8\uc9c0\ub9c9\uc5d4 \ud55c \uc74c \uc704\ub85c"
+   },
+   "moods": {
+    "en": [
+     "triumphant",
+     "upbeat",
+     "chiptune"
+    ],
+    "ja": [
+     "\u52dd\u5229",
+     "\u30a2\u30c3\u30d7\u30c6\u30f3\u30dd",
+     "\u30c1\u30c3\u30d7\u30c1\u30e5\u30fc\u30f3"
+    ],
+    "ko": [
+     "\uc2b9\ub9ac",
+     "\uc2e0\ub0a8",
+     "\uce69\ud2a0"
+    ]
+   },
+   "energy": 5,
+   "vocals": false,
+   "instruments": [
+    "8-bit lead",
+    "8-bit arpeggio and bass",
+    "hand drums",
+    "plucked strings",
+    "music box"
+   ],
+   "bpm": 112,
+   "metre": "12/8",
+   "bar_s": 2.143,
+   "key": "Bb",
+   "scale": "Korean pentatonic (pyeongjo)",
+   "duration_s": 111.37,
+   "duration": "1:51",
+   "loudness_lufs": -15.14,
+   "true_peak_dbtp": -1.15,
+   "sections": [
+    {
+     "name": "intro",
+     "start_s": 0.0,
+     "end_s": 4.29,
+     "note": "A drum roll, then one bar of band. No melody."
+    },
+    {
+     "name": "theme",
+     "start_s": 4.29,
+     "end_s": 21.43,
+     "note": "Main tune."
+    },
+    {
+     "name": "theme",
+     "start_s": 21.43,
+     "end_s": 38.57,
+     "note": "Main tune."
+    },
+    {
+     "name": "breakdown",
+     "start_s": 38.57,
+     "end_s": 55.71,
+     "note": "Thinner: bass, drums and one solo instrument."
+    },
+    {
+     "name": "reprise",
+     "start_s": 55.71,
+     "end_s": 72.86,
+     "note": "Main tune again, fuller, melody doubled."
+    },
+    {
+     "name": "reprise",
+     "start_s": 72.86,
+     "end_s": 90.0,
+     "note": "Main tune again, fuller, melody doubled."
+    },
+    {
+     "name": "finale",
+     "start_s": 90.0,
+     "end_s": 107.14,
+     "note": "Last and fullest pass of the tune."
+    },
+    {
+     "name": "ending",
+     "start_s": 107.14,
+     "end_s": 111.37,
+     "note": "Stops on a short two-note tag."
+    }
+   ],
+   "notes": [
+    "The finale moves up a whole tone (B-flat to C)."
+   ],
+   "page": "https://ponkiland.com/#victory-lap",
+   "files": {
+    "mp3": {
+     "path": "audio/mp3/08_Victory_Lap.mp3",
+     "url": "https://ponkiland.com/audio/mp3/08_Victory_Lap.mp3",
+     "bytes": 4567797,
+     "sha256": "dce85c84cd661870801ffc6b855a44532652d94110c5082208e8f364dc8f64bf",
+     "format": "MP3, 320 kbps, 44.1 kHz stereo"
+    },
+    "wav": {
+     "path": "audio/wav/08_Victory_Lap.wav",
+     "url": "https://ponkiland.com/audio/wav/08_Victory_Lap.wav",
+     "bytes": 19645784,
+     "sha256": "cd6b8a32ab77ce860c11d5c345811bf09d14d4ae368e7d2d4534fefcf75528b0",
+     "format": "WAV, 16-bit, 44.1 kHz stereo"
+    }
+   },
+   "credit": "Music: \"Victory Lap\" by Ponkiland (CC BY 4.0) https://ponkiland.com/"
+  },
+  {
+   "id": "everybody-wanted-one",
+   "number": 9,
+   "title": "Everybody Wanted One",
+   "title_ja": "\u307f\u3093\u306a\u304c\u6b32\u3057\u304c\u3063\u305f",
+   "title_ko": "\ubaa8\ub450\uac00 \uac16\uace0 \uc2f6\uc5b4 \ud588\ub2e4",
+   "pick_when": "Celebration: travel, food, festivals, shopping hauls, good news.",
+   "use_for": {
+    "en": "Travel, food, festivals, shopping hauls, good news",
+    "ja": "\u65c5\u3001\u30b0\u30eb\u30e1\u3001\u304a\u796d\u308a\u3001\u8cfc\u5165\u54c1\u7d39\u4ecb\u3001\u3046\u308c\u3057\u3044\u5831\u544a\u306b",
+    "ko": "\uc5ec\ud589, \uba39\ubc29, \ucd95\uc81c, \ud558\uc6b8, \uae30\uc05c \uc18c\uc2dd\uc5d0"
+   },
+   "sound": {
+    "en": "Island-festival flute, off-beat strums, a big drum and hand claps",
+    "ja": "\u5cf6\u306e\u304a\u796d\u308a\u98a8\u306e\u7b1b\u3001\u88cf\u6253\u3061\u306e\u30b9\u30c8\u30ed\u30fc\u30af\u3001\u5927\u592a\u9f13\u3068\u624b\u62cd\u5b50",
+    "ko": "\uc12c \ucd95\uc81c\ud48d \ud53c\ub9ac, \uc5c7\ubc15 \uc2a4\ud2b8\ub7fc, \ud070\ubd81\uacfc \ubc15\uc218"
+   },
+   "moods": {
+    "en": [
+     "happy",
+     "festive",
+     "hand claps"
+    ],
+    "ja": [
+     "\u30cf\u30c3\u30d4\u30fc",
+     "\u304a\u796d\u308a",
+     "\u624b\u62cd\u5b50"
+    ],
+    "ko": [
+     "\ubc1d\uc74c",
+     "\ucd95\uc81c",
+     "\ubc15\uc218"
+    ]
+   },
+   "energy": 4,
+   "vocals": false,
+   "instruments": [
+    "flute",
+    "off-beat strummed chords",
+    "big drum",
+    "hand claps",
+    "plucked strings"
+   ],
+   "bpm": 122,
+   "metre": "4/4",
+   "bar_s": 1.967,
+   "key": "Ab",
+   "scale": "Okinawan pentatonic (Ryukyu)",
+   "duration_s": 122.65,
+   "duration": "2:02",
+   "loudness_lufs": -15.0,
+   "true_peak_dbtp": -1.15,
+   "sections": [
+    {
+     "name": "intro",
+     "start_s": 0.0,
+     "end_s": 7.87,
+     "note": "Drum and claps, then bass and off-beat chords; the flute enters with a two-note pickup at the very end."
+    },
+    {
+     "name": "theme",
+     "start_s": 7.87,
+     "end_s": 23.61,
+     "note": "Main tune."
+    },
+    {
+     "name": "theme",
+     "start_s": 23.61,
+     "end_s": 39.34,
+     "note": "Main tune."
+    },
+    {
+     "name": "breakdown",
+     "start_s": 39.34,
+     "end_s": 55.08,
+     "note": "Thinner: bass, drums and one solo instrument."
+    },
+    {
+     "name": "reprise",
+     "start_s": 55.08,
+     "end_s": 70.82,
+     "note": "Main tune again, fuller, melody doubled."
+    },
+    {
+     "name": "second tune",
+     "start_s": 70.82,
+     "end_s": 86.56,
+     "note": "The bridge tune with the full band."
+    },
+    {
+     "name": "reprise",
+     "start_s": 86.56,
+     "end_s": 102.3,
+     "note": "Main tune again, fuller, melody doubled."
+    },
+    {
+     "name": "finale",
+     "start_s": 102.3,
+     "end_s": 118.03,
+     "note": "Last and fullest pass of the tune."
+    },
+    {
+     "name": "ending",
+     "start_s": 118.03,
+     "end_s": 122.65,
+     "note": "Stops on a short two-note tag."
+    }
+   ],
+   "notes": [],
+   "page": "https://ponkiland.com/#everybody-wanted-one",
+   "files": {
+    "mp3": {
+     "path": "audio/mp3/09_Everybody_Wanted_One.mp3",
+     "url": "https://ponkiland.com/audio/mp3/09_Everybody_Wanted_One.mp3",
+     "bytes": 5019202,
+     "sha256": "4d9ef66aa30f8fc28a5ce2c31c2ef7407cdb5c29502101e75dfb02cb005c1b4f",
+     "format": "MP3, 320 kbps, 44.1 kHz stereo"
+    },
+    "wav": {
+     "path": "audio/wav/09_Everybody_Wanted_One.wav",
+     "url": "https://ponkiland.com/audio/wav/09_Everybody_Wanted_One.wav",
+     "bytes": 21635324,
+     "sha256": "34ca5748be4c627947206fa5c15c93d170660dd0b71e6d3d9dcc202da864acf4",
+     "format": "WAV, 16-bit, 44.1 kHz stereo"
+    }
+   },
+   "credit": "Music: \"Everybody Wanted One\" by Ponkiland (CC BY 4.0) https://ponkiland.com/"
+  },
+  {
+   "id": "and-thats-how-it-began",
+   "number": 10,
+   "title": "And That's How It Began",
+   "title_ja": "\u3053\u3046\u3057\u3066\u59cb\u307e\u308a\u307e\u3057\u305f",
+   "title_ko": "\uadf8\ub807\uac8c \uc2dc\uc791\ub418\uc5c8\uc2b5\ub2c8\ub2e4",
+   "pick_when": "Closings: outros, credits, summaries, reflective last words.",
+   "use_for": {
+    "en": "Outros, credits, closing thoughts",
+    "ja": "\u30a8\u30f3\u30c7\u30a3\u30f3\u30b0\u3001\u30af\u30ec\u30b8\u30c3\u30c8\u3001\u7de0\u3081\u306e\u3072\u3068\u3053\u3068\u306b",
+    "ko": "\uc544\uc6c3\ud2b8\ub85c, \uc5d4\ub529 \ud06c\ub808\ub527, \ub9c8\ubb34\ub9ac \uba58\ud2b8\uc5d0"
+   },
+   "sound": {
+    "en": "A lone plucked string, then the band joins in a slow 6/8",
+    "ja": "\u5f26\u306e\u72ec\u594f\u304b\u3089\u59cb\u307e\u308a\u3001\u3086\u3063\u305f\u308a\u3057\u305f6/8\u62cd\u5b50\u306e\u5408\u594f\u3078",
+    "ko": "\ud604 \ub3c5\uc8fc\ub85c \uc2dc\uc791\ud574 \ub290\ub9b0 6/8\ubc15\uc790 \ud569\uc8fc\ub85c"
+   },
+   "moods": {
+    "en": [
+     "ending",
+     "warm",
+     "unhurried"
+    ],
+    "ja": [
+     "\u30a8\u30f3\u30c7\u30a3\u30f3\u30b0",
+     "\u4f59\u97fb",
+     "\u3086\u3063\u305f\u308a"
+    ],
+    "ko": [
+     "\ub9c8\ubb34\ub9ac",
+     "\uc5ec\uc6b4",
+     "\ub290\uae0b"
+    ]
+   },
+   "energy": 1,
+   "vocals": false,
+   "instruments": [
+    "solo plucked string",
+    "low flute",
+    "soft pad",
+    "music box"
+   ],
+   "bpm": 50,
+   "metre": "6/8",
+   "bar_s": 2.4,
+   "key": "Eb",
+   "scale": "Korean pentatonic (pyeongjo)",
+   "duration_s": 111.83,
+   "duration": "1:51",
+   "loudness_lufs": -16.13,
+   "true_peak_dbtp": -1.15,
+   "sections": [
+    {
+     "name": "intro",
+     "start_s": 0.0,
+     "end_s": 9.6,
+     "note": "A solo plucked string plays the tune from the first bar."
+    },
+    {
+     "name": "theme",
+     "start_s": 9.6,
+     "end_s": 28.8,
+     "note": "Main tune."
+    },
+    {
+     "name": "bridge",
+     "start_s": 28.8,
+     "end_s": 48.0,
+     "note": "Softer. Another instrument takes the tune."
+    },
+    {
+     "name": "theme",
+     "start_s": 48.0,
+     "end_s": 67.2,
+     "note": "Main tune."
+    },
+    {
+     "name": "reprise",
+     "start_s": 67.2,
+     "end_s": 86.4,
+     "note": "Main tune again, fuller, melody doubled."
+    },
+    {
+     "name": "finale",
+     "start_s": 86.4,
+     "end_s": 106.08,
+     "note": "Last and fullest pass of the tune."
+    },
+    {
+     "name": "ending",
+     "start_s": 106.08,
+     "end_s": 111.83,
+     "note": "Slows down and lets the last chord ring."
+    }
+   ],
+   "notes": [],
+   "page": "https://ponkiland.com/#and-thats-how-it-began",
+   "files": {
+    "mp3": {
+     "path": "audio/mp3/10_And_Thats_How_It_Began.mp3",
+     "url": "https://ponkiland.com/audio/mp3/10_And_Thats_How_It_Began.mp3",
+     "bytes": 4585574,
+     "sha256": "146dd8f73885693e79f53532215e175e706cb2b0bd236148cddd839dcbc1ef3a",
+     "format": "MP3, 320 kbps, 44.1 kHz stereo"
+    },
+    "wav": {
+     "path": "audio/wav/10_And_Thats_How_It_Began.wav",
+     "url": "https://ponkiland.com/audio/wav/10_And_Thats_How_It_Began.wav",
+     "bytes": 19726372,
+     "sha256": "1d2dba57c428ae1177183c2d9400f5e9e751828c240ab90deb9f10af6d475db2",
+     "format": "WAV, 16-bit, 44.1 kHz stereo"
+    }
+   },
+   "credit": "Music: \"And That's How It Began\" by Ponkiland (CC BY 4.0) https://ponkiland.com/"
+  }
+ ]
+}
